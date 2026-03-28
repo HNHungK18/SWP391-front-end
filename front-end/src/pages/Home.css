@@ -1,0 +1,448 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+.home-container {
+	font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	background-color: #f8fafc;
+	background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+	background-size: 24px 24px;
+	min-height: 100vh;
+	color: #0f172a;
+}
+
+/* Navbar */
+.home-navbar {
+	padding: 24px 0;
+	background: transparent;
+	margin-bottom: 2rem;
+}
+
+.home-brand {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	text-decoration: none;
+}
+
+.brand-logo-wrapper {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	border-radius: 8px;
+	background: #0f172a;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.brand-text {
+	font-size: 1.25rem;
+	font-weight: 700;
+	color: #0f172a;
+	letter-spacing: -0.025em;
+}
+
+.btn-login-nav {
+	display: flex;
+	align-items: center;
+	background: #0f172a !important;
+	border: none !important;
+	color: white !important;
+	padding: 10px 20px !important;
+	font-weight: 500 !important;
+	font-size: 0.95rem !important;
+	border-radius: 8px !important;
+	transition: all 0.2s ease !important;
+	box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.btn-login-nav:hover {
+	background: #1e293b !important;
+	transform: translateY(-1px);
+	box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* Hero Section */
+.home-hero {
+	padding: 40px 0 80px;
+}
+
+.hero-content {
+	max-width: 580px;
+}
+
+.hero-badge {
+	display: inline-block;
+	padding: 6px 12px;
+	background: #e0e7ff;
+	color: #4338ca;
+	border-radius: 9999px;
+	font-size: 0.875rem;
+	font-weight: 600;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	margin-bottom: 24px;
+	border: 1px solid rgba(67, 56, 202, 0.1);
+}
+
+.hero-title {
+	font-size: 3.5rem;
+	font-weight: 800;
+	line-height: 1.15;
+	letter-spacing: -0.025em;
+	color: #0f172a;
+	margin-bottom: 24px;
+}
+
+.text-gradient {
+	color: #2563eb;
+}
+
+.hero-subtitle {
+	font-size: 1.125rem;
+	color: #64748b;
+	line-height: 1.6;
+	margin-bottom: 32px;
+}
+
+.hero-actions {
+	display: flex;
+	gap: 16px;
+	margin-bottom: 40px;
+}
+
+.btn-hero-primary {
+	background: #2563eb !important;
+	border: none !important;
+	padding: 12px 28px !important;
+	font-size: 1rem !important;
+	font-weight: 600 !important;
+	border-radius: 8px !important;
+	color: white !important;
+	box-shadow: 0 1px 3px rgba(37, 99, 235, 0.1) !important;
+	transition: all 0.2s !important;
+}
+
+.btn-hero-primary:hover {
+	transform: translateY(-1px);
+	box-shadow: 0 4px 6px rgba(37, 99, 235, 0.2) !important;
+	background: #1d4ed8 !important;
+}
+
+.btn-hero-secondary {
+	background: white !important;
+	border: 1px solid #e2e8f0 !important;
+	color: #0f172a !important;
+	padding: 12px 28px !important;
+	font-size: 1rem !important;
+	font-weight: 600 !important;
+	border-radius: 8px !important;
+	transition: all 0.2s ease !important;
+	box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+}
+
+.btn-hero-secondary:hover {
+	background: #f8fafc !important;
+	border-color: #cbd5e1 !important;
+}
+
+.integration-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 16px;
+	padding: 12px 20px;
+	background: white;
+	border-radius: 12px;
+	border: 1px solid #e2e8f0;
+	box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.integration-text {
+	font-size: 0.875rem;
+	font-weight: 600;
+	color: #475569;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+}
+
+.integration-icons {
+	display: flex;
+	gap: 12px;
+	align-items: center;
+}
+
+/* Features Section */
+.features-section {
+	padding: 100px 0;
+	background: white;
+	border-top: 1px solid #e2e8f0;
+	border-bottom: 1px solid #e2e8f0;
+}
+
+.section-header {
+	text-align: center;
+	margin-bottom: 64px;
+}
+
+.section-subtitle {
+	color: #6366f1;
+	font-weight: 600;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	font-size: 0.875rem;
+	margin-bottom: 12px;
+}
+
+.section-title {
+	font-size: 2.25rem;
+	font-weight: 800;
+	color: #0f172a;
+	letter-spacing: -0.025em;
+}
+
+.feature-card {
+	background: white;
+	border: 1px solid #e2e8f0;
+	border-radius: 16px;
+	padding: 32px;
+	height: 100%;
+	transition: all 0.3s ease;
+	box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.feature-card:hover {
+	box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+	transform: translateY(-4px);
+	border-color: #cbd5e1;
+}
+
+.feature-icon-wrapper {
+	width: 48px;
+	height: 48px;
+	border-radius: 12px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 1.25rem;
+	margin-bottom: 24px;
+}
+
+.icon-blue { background: #eff6ff; color: #3b82f6; }
+.icon-purple { background: #f5f3ff; color: #8b5cf6; }
+.icon-orange { background: #fff7ed; color: #f97316; }
+.icon-green { background: #f0fdf4; color: #22c55e; }
+
+.feature-card h3 {
+	font-size: 1.25rem;
+	font-weight: 700;
+	color: #0f172a;
+	margin-bottom: 12px;
+}
+
+.feature-card p {
+	color: #64748b;
+	line-height: 1.6;
+	margin: 0;
+	font-size: 0.95rem;
+}
+
+/* Roles / Built For Everyone */
+.roles-section {
+	padding: 100px 0;
+}
+
+.role-card {
+	background: white;
+	border: 1px solid #e2e8f0;
+	border-radius: 16px;
+	padding: 32px;
+	height: 100%;
+	box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+.role-header {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	margin-bottom: 24px;
+}
+
+.role-icon {
+	width: 40px;
+	height: 40px;
+	border-radius: 10px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: white;
+	font-size: 1rem;
+	background: #0f172a;
+}
+
+.role-header h4 {
+	margin: 0;
+	font-size: 1.25rem;
+	font-weight: 700;
+	color: #0f172a;
+}
+
+.role-card ul {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.role-card ul li {
+	color: #64748b;
+	font-size: 0.95rem;
+	line-height: 1.5;
+	margin-bottom: 12px;
+	position: relative;
+	padding-left: 20px;
+}
+
+.role-card ul li::before {
+	content: "•";
+	position: absolute;
+	left: 0;
+	color: #a8b2d1;
+	font-weight: bold;
+}
+
+/* CTA */
+.cta-section {
+	padding: 80px 0;
+	text-align: center;
+	background: white;
+	border-top: 1px solid #e2e8f0;
+}
+
+.cta-section h2 {
+	font-size: 2.25rem;
+	font-weight: 800;
+	color: #0f172a;
+	margin-bottom: 16px;
+	letter-spacing: -0.025em;
+}
+
+.cta-section p {
+	font-size: 1.125rem;
+	color: #64748b;
+	margin-bottom: 32px;
+	max-width: 600px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.btn-cta {
+	background: #0f172a !important;
+	border: none !important;
+	padding: 14px 32px !important;
+	font-size: 1.125rem !important;
+	font-weight: 600 !important;
+	border-radius: 8px !important;
+	box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+	transition: all 0.2s ease !important;
+}
+
+.btn-cta:hover {
+	background: #1e293b !important;
+	transform: translateY(-2px);
+	box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Floating UI Presentation on Right */
+.hero-visual {
+	position: relative;
+	width: 100%;
+	height: 480px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.floating-card-1, .floating-card-2, .floating-card-3 {
+	position: absolute;
+	background: white;
+	border: 1px solid #e2e8f0;
+	border-radius: 12px;
+	padding: 24px;
+	box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+	transition: transform 0.3s ease;
+}
+
+.floating-card-1:hover, .floating-card-2:hover, .floating-card-3:hover {
+	transform: translateY(-4px);
+}
+
+.floating-card-1 {
+	top: 20px;
+	left: 40px;
+	width: 320px;
+	z-index: 2;
+}
+
+.floating-card-2 {
+	top: 180px;
+	left: 140px;
+	width: 340px;
+	z-index: 3;
+}
+
+.floating-card-3 {
+	top: 320px;
+	left: 20px;
+	width: 300px;
+	z-index: 1;
+}
+
+.mock-ui-header {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 16px;
+}
+
+.mock-ui-icon {
+	width: 36px;
+	height: 36px;
+	border-radius: 8px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.mock-ui-title {
+	font-weight: 600;
+	font-size: 0.95rem;
+	color: #0f172a;
+}
+.mock-ui-subtitle {
+	font-size: 0.8rem;
+	color: #64748b;
+}
+
+.mock-ui-progress {
+	height: 6px;
+	background: #f1f5f9;
+	border-radius: 4px;
+	overflow: hidden;
+	margin-bottom: 8px;
+}
+
+.mock-ui-bar {
+	height: 100%;
+	background: #2563eb;
+	width: 70%;
+	border-radius: 4px;
+}
+
+/* Animations */
+@keyframes float {
+	0% { transform: translateY(0px); }
+	50% { transform: translateY(-10px); }
+	100% { transform: translateY(0px); }
+}
+
+.floating-card-1 { animation: float 6s ease-in-out infinite; }
+.floating-card-2 { animation: float 7s ease-in-out infinite reverse; }
+.floating-card-3 { animation: float 8s ease-in-out infinite 1s; }

@@ -1,0 +1,82 @@
+.lecturer-dashboard-bg {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 25%, #f1f3f4 50%, #e3f2fd 75%, #f3e5f5 100%);
+  min-height: 100vh;
+  text-align: center;
+}
+
+.lecturer-dashboard-bg h1,
+.lecturer-dashboard-bg p {
+  text-align: center;
+}
+
+.lecturer-table {
+  display: table;
+  width: 100%;
+}
+
+.group-card {
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s, box-shadow 0.2s;
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  text-align: center;
+}
+
+.group-card:hover,
+.group-card.selected {
+  background-color: #f0f8ff;
+  border-color: #007bff;
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.3);
+}
+
+.team-color-0 {
+  background-color: #e3f2fd !important; 
+}
+
+.team-color-1 {
+  background-color: #f3e5f5 !important; 
+}
+
+.team-color-2 {
+  background-color: #e8f5e8 !important; 
+}
+
+.team-color-3 {
+  background-color: #fff3e0 !important; 
+}
+
+.team-color-4 {
+  background-color: #fce4ec !important; 
+}
+
+.team-color-5 {
+  background-color: #f1f8e9 !important; 
+}
+
+.team-color-6 {
+  background-color: #ede7f6 !important; 
+}
+
+.team-color-7 {
+  background-color: #fff8e1 !important; 
+}
+
+.custom-tabs .nav-link {
+  border-radius: 8px 8px 0 0;
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  margin-right: 5px;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+  color: #495057;
+}
+
+.custom-tabs .nav-link:hover {
+  background-color: #e9ecef;
+  color: #007bff;
+}
+
+.custom-tabs .nav-link.active {
+  background-color: #007bff;
+  color: white;
+  border-color: #007bff;
+}
