@@ -7,7 +7,7 @@ import StudentDashboard from "../pages/student/Dashboard";
 import LeaderDashboard from "../pages/student/leader/LeaderDashboard";
 import MemberDashboard from "../pages/student/member/MemberDashboard";
 import ProtectedRoute from "./ProtectedRoute";
-import { Navigate } from "react-router-dom";
+
 
 export default function AppRoutes() {
   return (
